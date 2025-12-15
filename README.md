@@ -124,7 +124,13 @@ A full-stack web application that simulates installment-based payments (BNPL-sty
    cd "Installment Payments & Spending Platform"
    ```
 
-2. **Start all services**
+2. **Set up environment variables**
+   ```bash
+   cp .env.example .env
+   ```
+   Edit `.env` and set secure passwords. The `.env` file is gitignored and will not be committed.
+
+3. **Start all services**
    ```bash
    docker-compose up --build
    ```
